@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>AURELLE Skin — Skincare Premium</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announce">Frete grátis em pedidos acima de <b>R$ 199</b> &nbsp;·&nbsp; 10% OFF na primeira compra com o cupom <b>AURELLE10</b></div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio">AURELLE<small>SKIN · CLÍNICA</small></a>
+    <nav>
+      <a href="#categorias">Categorias</a>
+      <a href="#loja">Loja</a>
+      <a href="#ritual">Ritual</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#quiz">Quiz da pele</a>
+    </nav>
+    <button class="cart-btn" id="openCart" aria-label="Abrir sacola">🛍️ Sacola <span class="cart-count" id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <div class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Skincare de clínica, em casa</span>
+        <h1>Sua pele, em sua <em>melhor luz.</em></h1>
+        <p class="lead">Fórmulas concentradas com vitamina C, ácido hialurônico e ceramidas — o mesmo ritual que aplicamos na clínica, agora na sua prateleira. Texturas leves, perfume suave e resultado visível em semanas.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#loja">Comprar agora →</a>
+          <a class="btn btn-ghost" href="#quiz">Descobrir meu ritual</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>+42 mil</b><span>clientes atendidas</span></div>
+          <div><b>4,9 ★</b><span>avaliação média</span></div>
+          <div><b>98%</b><span>sentiram mais viço*</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit-badge" aria-hidden="true">
+          <svg viewBox="0 0 100 100"><defs><path id="circ" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs><text><textPath href="#circ">vitamina c · hialurônico · ceramidas · </textPath></text></svg>
+          <span class="core">✦</span>
+        </div>
+        <div class="hero-arch"><img id="heroImg" src="foto-1.webp" alt="Frasco de sérum dourado AURELLE sobre pedestal de pedra, com gota suspensa"></div>
+        <div class="chip-float cf1" data-depth="18"><span class="dot">🍊</span><span>Vitamina C 15%<small>viço e uniformidade</small></span></div>
+        <div class="chip-float cf2" data-depth="-14"><span class="dot">💧</span><span>Ácido Hialurônico<small>hidratação profunda</small></span></div>
+        <div class="chip-float cf3" data-depth="10"><span class="dot">🌹</span><span>Água de Rosas<small>calma e frescor</small></span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+    <span>Limpar</span><span>Tratar</span><span>Hidratar</span><span>Proteger</span><span>Brilhar</span>
+  </div></div>
+
+  <!-- CATEGORIAS -->
+  <section id="categorias">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Por onde começar</span>
+        <h2>Escolha pelo <em>momento</em> do ritual</h2>
+        <p>Cada etapa prepara a pele para a próxima. Toque em uma categoria para ver os produtos dela na loja.</p>
+      </div>
+      <div class="cats reveal">
+        <button class="cat" data-cat="limpeza"><img src="foto-2.jpg" alt="Gel de limpeza transparente com espuma cremosa"><span class="cat-label"><b>Limpeza</b><span>espumas e tônicos suaves</span></span></button>
+        <button class="cat" data-cat="tratamento"><img src="foto-3.jpg" alt="Sérum dourado com conta-gotas sobre tecido de cetim"><span class="cat-label"><b>Tratamento</b><span>séruns concentrados</span></span></button>
+        <button class="cat" data-cat="hidratacao"><img src="foto-4.jpg" alt="Pote de creme hidratante aberto em fundo rosé"><span class="cat-label"><b>Hidratação</b><span>cremes e géis calmantes</span></span></button>
+        <button class="cat" data-cat="protecao"><img src="foto-5.jpg" alt="Bisnaga branca de protetor solar em fundo rosé"><span class="cat-label"><b>Proteção</b><span>protetor solar diário</span></span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOJA -->
+  <section id="loja" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">A loja</span>
+        <h2>Os queridinhos da <em>clínica</em></h2>
+        <p>Toque em um produto para ver benefícios, ingredientes e modo de uso. Monte sua sacola e finalize pelo WhatsApp.</p>
+      </div>
+      <div class="shop-tools reveal" id="filters">
+        <button class="pill active" data-filter="todos">Todos</button>
+        <button class="pill" data-filter="limpeza">Limpeza</button>
+        <button class="pill" data-filter="tratamento">Tratamento</button>
+        <button class="pill" data-filter="hidratacao">Hidratação</button>
+        <button class="pill" data-filter="protecao">Proteção</button>
+        <button class="pill" data-filter="kits">Kits</button>
+        <span class="spacer"></span>
+        <label class="search-box">🔍 <input id="search" type="search" placeholder="Buscar produto…" aria-label="Buscar produto"></label>
+        <select class="sort-select" id="sort" aria-label="Ordenar produtos">
+          <option value="relevancia">Mais vendidos</option>
+          <option value="menor">Menor preço</option>
+          <option value="maior">Maior preço</option>
+          <option value="nota">Melhor avaliação</option>
+        </select>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <!-- RITUAL -->
+  <section class="ritual" id="ritual">
+    <div class="wrap ritual-grid">
+      <div class="ritual-img reveal">
+        <img src="foto-6.webp" alt="Cliente recebendo massagem facial relaxante na clínica AURELLE">
+        <span class="tag">✦ Ritual facial na clínica — agende pelo WhatsApp</span>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">O ritual AURELLE</span>
+        <h2 class="serif" style="font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:600;line-height:1.05;margin:.7rem 0 1.4rem">Quatro passos, <em style="color:var(--rose)">cinco minutos</em></h2>
+        <div class="step-tabs" id="stepTabs"></div>
+        <div class="step-progress"><i id="stepBar"></i></div>
+        <div class="step-panel" id="stepPanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTES -->
+  <section id="ingredientes">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Dentro do frasco</span>
+        <h2>Ingredientes que <em>entregam</em></h2>
+        <p>Sem promessas vazias: ativos em concentrações estudadas, combinados para trabalhar juntos. Toque para explorar.</p>
+      </div>
+      <div class="ing-grid reveal">
+        <div class="ing-list" id="ingList"></div>
+        <div class="ing-panel" id="ingPanel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="quiz" style="padding-top:0">
+    <div class="wrap">
+      <div class="quiz reveal">
+        <div>
+          <span class="eyebrow">Quiz da pele</span>
+          <h2>Não sabe por onde começar? <em>A gente indica.</em></h2>
+          <p class="sub">Responda três perguntinhas rápidas e receba a recomendação ideal para o seu tipo de pele e objetivo — direto para a sacola, se quiser.</p>
+        </div>
+        <div class="quiz-box" id="quizBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Quem usa, conta</span>
+        <h2>Peles reais, <em>resultados reais</em></h2>
+      </div>
+      <div class="testi reveal">
+        <div class="stars" style="font-size:1.1rem">★★★★★</div>
+        <p class="quote" id="quote"></p>
+        <p class="who" id="who"></p>
+        <div class="testi-nav">
+          <button id="prevT" aria-label="Depoimento anterior">←</button>
+          <button id="nextT" aria-label="Próximo depoimento">→</button>
+        </div>
+        <div class="dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ + NEWS -->
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">Dúvidas frequentes</span>
+        <h2>Perguntas &amp; <em>respostas</em></h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary>Os produtos servem para pele sensível?</summary><p>Sim. As fórmulas são dermatologicamente testadas, sem fragrância forte e com ativos calmantes como aloe vera e pantenol. Mesmo assim, faça o teste de toque atrás da orelha nas primeiras aplicações.</p></details>
+        <details><summary>Em quanto tempo vejo resultado?</summary><p>Hidratação e maciez aparecem nos primeiros dias. Para viço e uniformidade do tom, o uso contínuo por 4 a 8 semanas é o período em que a maioria das clientes relata diferença visível.</p></details>
+        <details><summary>Como funciona a entrega?</summary><p>Você monta a sacola aqui no site e finaliza pelo WhatsApp. Confirmamos o pedido, combinamos pagamento (Pix ou cartão) e enviamos para todo o Brasil. Frete grátis em pedidos acima de R$ 199.</p></details>
+        <details><summary>Posso trocar se não me adaptar?</summary><p>Pode. Em até 30 dias, se o produto não funcionar para a sua pele, trocamos por outro item da linha ou devolvemos o valor — é só chamar no WhatsApp.</p></details>
+      </div>
+
+      <div class="news reveal" style="margin-top:3.5rem">
+        <h2>Receba <em>10% OFF</em> na primeira compra</h2>
+        <p>Entre para o Clube AURELLE e receba dicas de ritual, lançamentos e o cupom de boas-vindas no seu e-mail.</p>
+        <form id="newsForm" novalidate>
+          <input type="email" id="newsEmail" placeholder="Seu melhor e-mail" aria-label="Seu e-mail">
+          <button type="submit">Quero o desconto</button>
+        </form>
+        <p class="msg" id="newsMsg" role="status"></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#inicio">AURELLE<small>SKIN · CLÍNICA</small></a>
+        <p style="margin-top:1rem;max-width:19rem">Clínica de estética e linha de skincare própria, criada por especialistas em saúde da pele.</p>
+      </div>
+      <div>
+        <h4>Loja</h4>
+        <a href="#loja">Todos os produtos</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#quiz">Quiz da pele</a>
+        <a href="#ritual">O ritual</a>
+      </div>
+      <div>
+        <h4>Clínica</h4>
+        <p>Rua das Flores, 123 — Centro</p>
+        <p>Ponta Grossa · PR</p>
+        <p>Seg a Sáb · 9h às 19h</p>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <a href="https://wa.me/5542999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20AURELLE%20Skin%20e%20quero%20saber%20mais." target="_blank" rel="noopener">WhatsApp (42) 99999-9999</a>
+        <a href="mailto:contato@aurelleskin.com.br">contato@aurelleskin.com.br</a>
+        <a href="#ingredientes">Ingredientes</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 AURELLE Skin — preços e contatos de exemplo.</span>
+      <span>*Pesquisa de percepção com 312 clientes após 28 dias de uso.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5542999999999?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20AURELLE%20Skin%20e%20quero%20saber%20mais." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp">💬</a>
+
+<div class="overlay" id="overlay"></div>
+
+<!-- SACOLA -->
+<aside class="drawer" id="drawer" aria-label="Sacola de compras" aria-hidden="true">
+  <div class="drawer-head">
+    <h3>Sua sacola <span id="drawerCount" style="color:var(--rose)"></span></h3>
+    <button class="icon-btn" id="closeCart" aria-label="Fechar sacola">✕</button>
+  </div>
+  <div class="ship-bar" id="shipBar"></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="coupon">
+      <input id="couponInput" placeholder="Cupom (tente AURELLE10)" aria-label="Cupom de desconto">
+      <button id="applyCoupon">Aplicar</button>
+    </div>
+    <div class="totals" id="totals"></div>
+    <button class="checkout" id="checkout">💬 Finalizar pelo WhatsApp</button>
+    <p class="hint">Você confirma pagamento e entrega na conversa. Sem cadastro.</p>
+  </div>
+</aside>
+
+<!-- DETALHE -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-card" role="dialog" aria-modal="true" aria-label="Detalhe do produto">
+    <button class="icon-btn modal-close" id="closeModal" aria-label="Fechar detalhe">✕</button>
+    <div class="modal-img"><img id="modalImg" src="foto-3.jpg" alt="Produto AURELLE em destaque"></div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
